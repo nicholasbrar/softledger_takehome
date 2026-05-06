@@ -18,20 +18,20 @@
   - `npx ts-node src/scripts/sync/4_syncBillLineItems.ts`
   - `npx ts-node src/scripts/sync/5_syncPayments.ts`
 
-## Assumptions
-
-
-## Edge Cases and Decisions
+## Edge Cases and Decisions/Assumptions
 
 - Bills with missing vendors are skipped and logged instead of failing the full sync.
 - Bill line items or payments with missing parent bill or missing ledger account are skipped and logged.
 - Unknown Abacus account types fail fast during account sync to prevent bad account classification data.
+- Rely on stability and uniqueness of Abacus external id's.
+- Don't convert currencies. 
+- Syncing order based on dependencies.
 
 ## What I’d Change/Add With More Time
 
-- Add a single orchestrator script to run full sync order with one command.
-- Add retry/backoff handling for rate limits and transient API failures.
-- Add automated integrity checks and mapper tests for repeatable validation.
+- Write script that handles entire ETL pipeline.
+- Add more robust handling or API limits and make sure retry logic ensures all data always gets extracted.
+- Add more qa to detect bugs or data integrity issues.
 
 ## AI Use
 
