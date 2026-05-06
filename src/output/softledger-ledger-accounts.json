@@ -1,0 +1,132 @@
+[
+  {
+    "external_id": "acc_0001",
+    "name": "Operating Cash",
+    "number": "1010",
+    "type": "Asset",
+    "subtype": "BANK",
+    "natural_balance": "debit",
+    "description": "Primary operating checking account",
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0002",
+    "name": "Savings",
+    "number": "1020",
+    "type": "Asset",
+    "subtype": "BANK",
+    "natural_balance": "debit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0003",
+    "name": "Accounts Receivable",
+    "number": "1200",
+    "type": "Asset",
+    "subtype": "ACCOUNTS_RECEIVABLE",
+    "natural_balance": "debit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0004",
+    "name": "Accounts Payable",
+    "number": "2000",
+    "type": "Liability",
+    "subtype": "ACCOUNTS_PAYABLE",
+    "natural_balance": "credit",
+    "description": "Default AP liability account",
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0005",
+    "name": "Credit Card Payable",
+    "number": "2010",
+    "type": "Liability",
+    "subtype": "OTHER_CURRENT_LIABILITY",
+    "natural_balance": "credit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0006",
+    "name": "Retained Earnings",
+    "number": "3000",
+    "type": "Equity",
+    "subtype": "EQUITY",
+    "natural_balance": "credit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0007",
+    "name": "Revenue",
+    "number": "4000",
+    "type": "Revenue",
+    "subtype": "INCOME",
+    "natural_balance": "credit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0008",
+    "name": "Cost of Goods Sold",
+    "number": "5000",
+    "type": "Expense",
+    "subtype": "COST_OF_GOODS_SOLD",
+    "natural_balance": "debit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0009",
+    "name": "Rent Expense",
+    "number": "6010",
+    "type": "Expense",
+    "subtype": "EXPENSE",
+    "natural_balance": "debit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0010",
+    "name": "Utilities Expense",
+    "number": "6020",
+    "type": "Expense",
+    "subtype": "EXPENSE",
+    "natural_balance": "debit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0011",
+    "name": "Software & Subscriptions",
+    "number": "6030",
+    "type": "Expense",
+    "subtype": "EXPENSE",
+    "natural_balance": "debit",
+    "description": null,
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0012",
+    "name": "Professional Services",
+    "number": "6040",
+    "type": "Expense",
+    "subtype": "EXPENSE",
+    "natural_balance": "debit",
+    "description": "Legal, consulting, contractor fees",
+    "inactive": false
+  },
+  {
+    "external_id": "acc_0013",
+    "name": "Office Supplies",
+    "number": "6050",
+    "type": "Expense",
+    "subtype": "EXPENSE",
+    "natural_balance": "debit",
+    "description": "Retired 2025-11; use 6040 going forward",
+    "inactive": true
+  }
+]

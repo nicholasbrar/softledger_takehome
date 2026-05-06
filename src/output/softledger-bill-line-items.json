@@ -1,0 +1,542 @@
+[
+  {
+    "external_id": "lin_000101",
+    "bill_external_id": "bil_0001",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Copy paper, 10 reams",
+    "amount": "325.00",
+    "quantity": "10",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000102",
+    "bill_external_id": "bil_0001",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Pens, assorted",
+    "amount": "100.00",
+    "quantity": "4",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000201",
+    "bill_external_id": "bil_0002",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Consulting, 20 hrs @ 175",
+    "amount": "3500.00",
+    "quantity": "20",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000301",
+    "bill_external_id": "bil_0003",
+    "ledger_account_external_id": "acc_0011",
+    "line_type": "expense",
+    "description": "Dedicated hosting, April",
+    "amount": "1250.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000401",
+    "bill_external_id": "bil_0004",
+    "ledger_account_external_id": "acc_0009",
+    "line_type": "expense",
+    "description": "Office rent, 4,200 sqft",
+    "amount": "8500.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000501",
+    "bill_external_id": "bil_0005",
+    "ledger_account_external_id": "acc_0010",
+    "line_type": "expense",
+    "description": "Electricity service, March",
+    "amount": "687.43",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000601",
+    "bill_external_id": "bil_0006",
+    "ledger_account_external_id": "acc_0011",
+    "line_type": "expense",
+    "description": "Pro seats × 6",
+    "amount": "90.00",
+    "quantity": "6",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000602",
+    "bill_external_id": "bil_0006",
+    "ledger_account_external_id": "acc_0011",
+    "line_type": "expense",
+    "description": "Org seat",
+    "amount": "30.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000701",
+    "bill_external_id": "bil_0007",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Audit hours, senior",
+    "amount": "4725.00",
+    "quantity": "20",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000702",
+    "bill_external_id": "bil_0007",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Audit hours, analyst",
+    "amount": "475.00",
+    "quantity": "5",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000801",
+    "bill_external_id": "bil_0008",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Trademark filing fee",
+    "amount": "800.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000802",
+    "bill_external_id": "bil_0008",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Legal retainer, April",
+    "amount": "2000.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000901",
+    "bill_external_id": "bil_0009",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #551",
+    "amount": "280.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000902",
+    "bill_external_id": "bil_0009",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #552",
+    "amount": "320.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000903",
+    "bill_external_id": "bil_0009",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #553",
+    "amount": "290.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_000904",
+    "bill_external_id": "bil_0009",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #554",
+    "amount": "260.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001001",
+    "bill_external_id": "bil_0010",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Brand refresh — milestone 3 of 3",
+    "amount": "4000.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001101",
+    "bill_external_id": "bil_0011",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Desk, standing",
+    "amount": "1200.00",
+    "quantity": "2",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001102",
+    "bill_external_id": "bil_0011",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Chair, mesh",
+    "amount": "700.00",
+    "quantity": "2",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001103",
+    "bill_external_id": "bil_0011",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shredder",
+    "amount": "100.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001201",
+    "bill_external_id": "bil_0012",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Consulting, 20 hrs @ 175",
+    "amount": "3500.00",
+    "quantity": "20",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001301",
+    "bill_external_id": "bil_0013",
+    "ledger_account_external_id": "acc_0009",
+    "line_type": "expense",
+    "description": "Office rent, 4,200 sqft",
+    "amount": "7800.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001302",
+    "bill_external_id": "bil_0013",
+    "ledger_account_external_id": "acc_0009",
+    "line_type": "expense",
+    "description": "Storage space",
+    "amount": "500.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001303",
+    "bill_external_id": "bil_0013",
+    "ledger_account_external_id": "acc_0009",
+    "line_type": "expense",
+    "description": "Parking, 2 spaces",
+    "amount": "200.00",
+    "quantity": "2",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001401",
+    "bill_external_id": "bil_0014",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Contract review, 8 hrs",
+    "amount": "3400.00",
+    "quantity": "8",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001402",
+    "bill_external_id": "bil_0014",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Rebillable — client Widgetco",
+    "amount": "2000.00",
+    "quantity": "5",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001501",
+    "bill_external_id": "bil_0015",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Freight run #A",
+    "amount": "500.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001502",
+    "bill_external_id": "bil_0015",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Freight run #B",
+    "amount": "450.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001601",
+    "bill_external_id": "bil_0016",
+    "ledger_account_external_id": "acc_0010",
+    "line_type": "expense",
+    "description": "Electricity service, January",
+    "amount": "712.89",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001701",
+    "bill_external_id": "bil_0017",
+    "ledger_account_external_id": "acc_0011",
+    "line_type": "expense",
+    "description": "Dedicated hosting, February",
+    "amount": "1100.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001702",
+    "bill_external_id": "bil_0017",
+    "ledger_account_external_id": "acc_0011",
+    "line_type": "expense",
+    "description": "CDN overage",
+    "amount": "150.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001801",
+    "bill_external_id": "bil_0018",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Weekly cleaning, 4 visits",
+    "amount": "550.01",
+    "quantity": "4",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001802",
+    "bill_external_id": "bil_0018",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Deep clean, one-time",
+    "amount": "100.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001901",
+    "bill_external_id": "bil_0019",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #501",
+    "amount": "420.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001902",
+    "bill_external_id": "bil_0019",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #502",
+    "amount": "380.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001903",
+    "bill_external_id": "bil_0019",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #503",
+    "amount": "450.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001904",
+    "bill_external_id": "bil_0019",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #504",
+    "amount": "400.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_001905",
+    "bill_external_id": "bil_0019",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Shipment #505",
+    "amount": "450.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002001",
+    "bill_external_id": "bil_0020",
+    "ledger_account_external_id": "acc_0011",
+    "line_type": "expense",
+    "description": "Business fiber 1Gbps",
+    "amount": "499.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002101",
+    "bill_external_id": "bil_0021",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Illustration set A",
+    "amount": "2000.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002102",
+    "bill_external_id": "bil_0021",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Illustration set B",
+    "amount": "1800.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002103",
+    "bill_external_id": "bil_0021",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Revisions, 5 hrs",
+    "amount": "1000.00",
+    "quantity": "5",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002201",
+    "bill_external_id": "bil_0022",
+    "ledger_account_external_id": "acc_0009",
+    "line_type": "expense",
+    "description": "Office rent",
+    "amount": "8000.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002202",
+    "bill_external_id": "bil_0022",
+    "ledger_account_external_id": "acc_0009",
+    "line_type": "expense",
+    "description": "Parking + storage",
+    "amount": "500.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002301",
+    "bill_external_id": "bil_0023",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Discovery workshop",
+    "amount": "1800.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002302",
+    "bill_external_id": "bil_0023",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Gap analysis",
+    "amount": "1400.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002401",
+    "bill_external_id": "bil_0024",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Consulting, 24 hrs @ 175",
+    "amount": "4200.00",
+    "quantity": "24",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002501",
+    "bill_external_id": "bil_0025",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Retainer, April",
+    "amount": "1500.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002502",
+    "bill_external_id": "bil_0025",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Ad spend management fee",
+    "amount": "300.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002601",
+    "bill_external_id": "bil_0026",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Design sprint 2, fixed-price",
+    "amount": "2750.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002701",
+    "bill_external_id": "bil_0027",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Folders, 6-pack (ordered in error)",
+    "amount": "180.00",
+    "quantity": "10",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002801",
+    "bill_external_id": "bil_0028",
+    "ledger_account_external_id": "acc_0011",
+    "line_type": "expense",
+    "description": "Enterprise trial seats",
+    "amount": "320.00",
+    "quantity": "8",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_002901",
+    "bill_external_id": "bil_0029",
+    "ledger_account_external_id": "acc_0012",
+    "line_type": "expense",
+    "description": "Legacy line item",
+    "amount": "500.00",
+    "quantity": "1",
+    "tax_amount": null
+  },
+  {
+    "external_id": "lin_003001",
+    "bill_external_id": "bil_0030",
+    "ledger_account_external_id": "acc_0013",
+    "line_type": "expense",
+    "description": "Misc supplies",
+    "amount": "275.00",
+    "quantity": "1",
+    "tax_amount": null
+  }
+]

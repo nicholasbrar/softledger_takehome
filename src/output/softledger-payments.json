@@ -1,0 +1,242 @@
+[
+  {
+    "external_id": "blp_0001",
+    "type": "manual",
+    "payment_date": "2026-02-28",
+    "amount": "712.89",
+    "check_number": null,
+    "memo": "EDP electric — January",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0016"
+  },
+  {
+    "external_id": "blp_0002",
+    "type": "manual",
+    "payment_date": "2026-03-01",
+    "amount": "1250.00",
+    "check_number": null,
+    "memo": "Core Hosting — February",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0017"
+  },
+  {
+    "external_id": "blp_0003",
+    "type": "manual",
+    "payment_date": "2026-02-28",
+    "amount": "550.01",
+    "check_number": null,
+    "memo": "Juniper cleaning — February",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0018"
+  },
+  {
+    "external_id": "blp_0004",
+    "type": "manual",
+    "payment_date": "2026-02-28",
+    "amount": "100.00",
+    "check_number": null,
+    "memo": "Juniper cleaning — February",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0018"
+  },
+  {
+    "external_id": "blp_0005",
+    "type": "manual",
+    "payment_date": "2026-03-05",
+    "amount": "800.00",
+    "check_number": null,
+    "memo": "Weekly AP batch",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0019"
+  },
+  {
+    "external_id": "blp_0006",
+    "type": "manual",
+    "payment_date": "2026-03-05",
+    "amount": "200.00",
+    "check_number": null,
+    "memo": "Weekly AP batch",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0012"
+  },
+  {
+    "external_id": "blp_0007",
+    "type": "manual",
+    "payment_date": "2026-03-01",
+    "amount": "499.00",
+    "check_number": null,
+    "memo": "Metro Internet — February",
+    "ledger_account_external_id": "acc_0005",
+    "bill_external_id": "bil_0020"
+  },
+  {
+    "external_id": "blp_0008",
+    "type": "manual",
+    "payment_date": "2026-04-05",
+    "amount": "8500.00",
+    "check_number": null,
+    "memo": "Downtown rent: Feb settle + March partial",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0022"
+  },
+  {
+    "external_id": "blp_0009",
+    "type": "manual",
+    "payment_date": "2026-04-05",
+    "amount": "4250.00",
+    "check_number": null,
+    "memo": "Downtown rent: Feb settle + March partial",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0013"
+  },
+  {
+    "external_id": "blp_0010",
+    "type": "manual",
+    "payment_date": "2026-03-25",
+    "amount": "4800.00",
+    "check_number": "10421",
+    "memo": "Northwind freelance — February",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0021"
+  },
+  {
+    "external_id": "blp_0011",
+    "type": "manual",
+    "payment_date": "2026-04-03",
+    "amount": "2000.00",
+    "check_number": null,
+    "memo": "GreenTech — installment 1/2",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0023"
+  },
+  {
+    "external_id": "blp_0012",
+    "type": "manual",
+    "payment_date": "2026-03-20",
+    "amount": "500.00",
+    "check_number": null,
+    "memo": "Acme — installment 1/2 on bil_0011",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0011"
+  },
+  {
+    "external_id": "blp_0013",
+    "type": "manual",
+    "payment_date": "2026-04-01",
+    "amount": "550.00",
+    "check_number": null,
+    "memo": "Bright Consulting — March installment 1",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0012"
+  },
+  {
+    "external_id": "blp_0014",
+    "type": "manual",
+    "payment_date": "2026-04-08",
+    "amount": "3000.00",
+    "check_number": null,
+    "memo": "Inkwell — filing + partial retainer",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0014"
+  },
+  {
+    "external_id": "blp_0015",
+    "type": "manual",
+    "payment_date": "2026-04-10",
+    "amount": "200.00",
+    "check_number": null,
+    "memo": "Orbit — partial #1",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0015"
+  },
+  {
+    "external_id": "blp_0016",
+    "type": "manual",
+    "payment_date": "2026-03-28",
+    "amount": "700.00",
+    "check_number": null,
+    "memo": "Acme — installment 2/2 on bil_0011",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0011"
+  },
+  {
+    "external_id": "blp_0017",
+    "type": "manual",
+    "payment_date": "2026-04-12",
+    "amount": "1000.00",
+    "check_number": null,
+    "memo": "Bright — March installment 2",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0012"
+  },
+  {
+    "external_id": "blp_0018",
+    "type": "manual",
+    "payment_date": "2026-04-14",
+    "amount": "50.00",
+    "check_number": null,
+    "memo": "Orbit — partial #2, petty cash",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0015"
+  },
+  {
+    "external_id": "blp_0019",
+    "type": "manual",
+    "payment_date": "2026-03-15",
+    "amount": "600.00",
+    "check_number": null,
+    "memo": "Kinetic — installment 2/3",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0019"
+  },
+  {
+    "external_id": "blp_0020",
+    "type": "manual",
+    "payment_date": "2026-03-22",
+    "amount": "700.00",
+    "check_number": null,
+    "memo": "Multi-bill: Kinetic closeout + Orbit partial",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0019"
+  },
+  {
+    "external_id": "blp_0021",
+    "type": "manual",
+    "payment_date": "2026-03-22",
+    "amount": "100.00",
+    "check_number": null,
+    "memo": "Multi-bill: Kinetic closeout + Orbit partial",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0015"
+  },
+  {
+    "external_id": "blp_0022",
+    "type": "manual",
+    "payment_date": "2026-04-15",
+    "amount": "1200.00",
+    "check_number": null,
+    "memo": "GreenTech — installment 2/2 closeout",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0023"
+  },
+  {
+    "external_id": "blp_0023",
+    "type": "manual",
+    "payment_date": "2026-04-18",
+    "amount": "75.00",
+    "check_number": null,
+    "memo": "Orbit — partial #4",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0015"
+  },
+  {
+    "external_id": "blp_0024",
+    "type": "manual",
+    "payment_date": "2026-04-20",
+    "amount": "50.00",
+    "check_number": null,
+    "memo": "Orbit — partial #5 (petty cash)",
+    "ledger_account_external_id": "acc_0001",
+    "bill_external_id": "bil_0015"
+  }
+]
